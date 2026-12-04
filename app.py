@@ -85,7 +85,7 @@ def parse_pdf_allegro(file_bytes: bytes) -> pd.DataFrame:
     # Szukamy bloków zaczynających się od daty DD.MM.YYYY
     pattern = re.compile(
         r"(?P<date>\d{2}\.\d{2}\.\d{4})(?:\s+\d{2}:\d{2}(?::\d{2})?)?\s+"
-        r"(?P<body>.*?)(?=\n\d{2}\.\d{2}\.\d{4}|\Z)",
+        r"(?P<body">.*?)(?=\n\d{2}\.\d{2}\.\d{4}|\Z)",
         re.DOTALL,
     )
 
